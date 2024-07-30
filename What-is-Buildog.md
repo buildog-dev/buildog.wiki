@@ -6,7 +6,7 @@ Buildog is a web-based application designed to help bloggers write, schedule, an
 - Secondary Objectives: Enhance productivity, provide scheduling and analytics features, and offer a seamless publishing experience.
 
 ### Key Features
-- Content Editor: A rich text editor with markdown support, image upload, and embedding options.
+- Content Editor: A rich text editor with markdown support.
 - Scheduling: Advanced scheduling options to plan posts for future dates and times.
 - Publishing: One-click publishing to popular blogging platforms and social media.
 - Analytics: Real-time analytics to track views, engagement, and more.
